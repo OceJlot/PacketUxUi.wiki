@@ -49,6 +49,7 @@ For kotlin projects:
 Or if you wanna init packetevents by yourself:
 ```kotlin
     override fun onLoad() {
+        PacketEvents.setAPI(SpigotPacketEventsBuilder.build(this)) //Set api for packetevents
         PacketEvents.getAPI().load
     }
     override fun onEnable() {
