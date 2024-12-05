@@ -5,13 +5,13 @@ Gradle groovy DSL
 repositories {
     maven {'https://repo.papermc.io/repository/maven-public/'}
     maven {'https://repo.codemc.io/repository/maven-releases/'}
-    maven { url 'https://jitpack.io' }
+    maven { url 'TODO' }
 }
 
 dependencies {  
     compileOnly 'io.papermc.paper:paper-api:VERSION'
     compileOnly 'com.github.retrooper:packetevents-spigot:VERSION'
-    implementation 'net.craftoriya.ocejlot:packet-uxui:VERSION'
+    implementation 'TODO'
 }
 ```
 
@@ -20,13 +20,13 @@ or kotlin DSL
 repositories {
     maven("https://repo.papermc.io/repository/maven-public/")
     maven("https://repo.codemc.io/repository/maven-releases/")
-    maven ("https://jitpack.io")
+    maven ("TODO")
 }
 
 dependencies {  
     compileOnly ("io.papermc.paper:paper-api:VERSION")
     compileOnly ("com.github.retrooper:packetevents-spigot:VERSION")
-    implementation ("com.github.OceJlot:PacketUxUi:VERSION")
+    implementation ("TODO")
 }
 ```
 
@@ -37,6 +37,10 @@ Also use `compileOnly` if you have included it as a plugin.
 
 For kotlin projects:
 ```kotlin
+    override fun onLoad() {
+        PacketEvents.setAPI(SpigotPacketEventsBuilder.build(this)) //Set api for packetevents
+    }
+
     override fun onEnable() {
         PacketUxUiAPI.init()
         val menuService = PacketUxUiAPI.getService()
